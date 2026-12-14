@@ -1,4 +1,4 @@
-# Sistema de Reservas — Concorrência, Sincronização e Distribuição
+# Sistema de Reservas: Concorrência, Sincronização e Distribuição
 
 Atividade prática de **Programação Concorrente e Distribuída** (IFSC Câmpus Gaspar).
 
@@ -46,17 +46,6 @@ sistema-reservas/
 ├── docs/                      roteiro, relatório, protocolo e diagrama
 ├── logs/                      logs gerados na execução
 └── pom.xml                    faz o editor do VS Code reconhecer o projeto Java
-```
-
-## Publicar no Git
-
-```
-git init
-git add .
-git commit -m "Sistema de reservas: concorrencia, sincronizacao e replicacao"
-git branch -M main
-git remote add origin https://github.com/jarbasmferreirajr/sistema-reservas.git
-git push -u origin main
 ```
 
 ## Checklist do enunciado

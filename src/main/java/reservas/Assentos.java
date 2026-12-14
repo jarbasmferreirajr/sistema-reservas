@@ -16,7 +16,7 @@ import java.util.function.Consumer;
  * sobrescrever o trabalho da outra.
  *
  * O mesmo código roda nos dois experimentos; a única diferença é se a chamada passa
- * ou não por synchronized (this) — ver reservar() e cancelar().
+ * ou não por synchronized (this), como se vê em reservar() e cancelar().
  */
 public final class Assentos {
 

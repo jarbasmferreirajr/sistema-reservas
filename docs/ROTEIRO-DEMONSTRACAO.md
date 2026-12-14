@@ -1,4 +1,4 @@
-# Roteiro de execução — passo a passo
+# Roteiro de execução: passo a passo
 
 Tudo roda no VS Code pelo menu **Terminal → Executar Tarefa...**. A lista tem 6 tarefas numeradas, na ordem da apresentação:
 
@@ -23,7 +23,7 @@ Cada réplica e cada cliente abre num terminal com o próprio nome. Os terminais
 
 ---
 
-## Passo 1 — TESTE 1: réplicas + 3 clientes
+## Passo 1 (TESTE 1): réplicas + 3 clientes
 
 Rode a tarefa **1**, **uma vez só**. Se aparecer o aviso de que a tarefa já está ativa, feche o aviso: tudo já está rodando.
 
@@ -53,7 +53,7 @@ Agora faça as reservas. Clique dentro do terminal do cliente, digite o comando 
 
 ---
 
-## Passo 2 — TESTES 2 e 3: 30 reservas SEM sincronização
+## Passo 2 (TESTES 2 e 3): 30 reservas SEM sincronização
 
 Deixe tudo do passo 1 aberto e rode a tarefa **2**.
 
@@ -74,7 +74,7 @@ RESULTADO: INCONSISTENTE (condicao de corrida)
 
 ---
 
-## Passo 3 — TESTE 4: o mesmo teste COM sincronização
+## Passo 3 (TESTE 4): o mesmo teste COM sincronização
 
 Rode a tarefa **3**. Resultado:
 
@@ -90,7 +90,7 @@ RESULTADO: CONSISTENTE (30/30)
 
 ---
 
-## Passo 4 — TESTE 5: STATUS via UDP e comparação TCP × UDP
+## Passo 4 (TESTE 5): STATUS via UDP e comparação TCP × UDP
 
 Rode a tarefa **4**. Aparecem 3 blocos:
 
@@ -105,7 +105,7 @@ Rode a tarefa **4**. Aparecem 3 blocos:
 
 ---
 
-## Passo 5 — TESTE 6: queda de um cliente e de uma réplica
+## Passo 5 (TESTE 6): queda de um cliente e de uma réplica
 
 **a) Encerrar um cliente**
 - Clique no terminal **Cliente bruno** e aperte `Ctrl+C`. O terminal mostra que o processo terminou; é o esperado.

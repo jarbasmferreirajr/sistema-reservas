@@ -19,12 +19,12 @@ Regras gerais:
 
 | Comando | Função | Resposta de sucesso | Respostas de erro |
 |---|---|---|---|
-| `OLA\|<usuario>` | Apresentação ao conectar (opcional; faz o cliente aparecer em `CLIENTES` no STATUS) | `OLA\|REPLICA=1\|PAPEL=PRIMARIA\|PRIMARIA=1\|ASSENTOS=50` | — |
+| `OLA\|<usuario>` | Apresentação ao conectar (opcional; faz o cliente aparecer em `CLIENTES` no STATUS) | `OLA\|REPLICA=1\|PAPEL=PRIMARIA\|PRIMARIA=1\|ASSENTOS=50` | nenhuma |
 | `LISTAR` | Lista os assentos livres | `LISTA\|1,4,7,...` (vazio se lotado: `LISTA\|`) | `ERRO\|REPLICA_INICIALIZANDO` |
 | `RESERVAR\|<assento>\|<usuario>` | Reserva um assento | `OK\|RESERVADO\|<n>`<br>`OK\|JA_ERA_SEU\|<n>` | `ERRO\|ASSENTO_OCUPADO\|<n>`<br>`ERRO\|ASSENTO_INEXISTENTE\|<n>`<br>`ERRO\|ASSENTO_INVALIDO\|<x>`<br>`ERRO\|USUARIO_INVALIDO\|...`<br>`ERRO\|FORMATO_INVALIDO\|...`<br>`ERRO\|SEM_PRIMARIA\|...` (failover em andamento) |
 | `CANCELAR\|<assento>\|<usuario>` | Cancela uma reserva do próprio usuário | `OK\|CANCELADO\|<n>` | `ERRO\|ASSENTO_NAO_RESERVADO\|<n>`<br>`ERRO\|RESERVADO_POR_OUTRO_USUARIO\|<n>`<br>e os mesmos de formato do RESERVAR |
-| `SAIR` | Encerra a conexão | `BYE` | — |
-| *(qualquer outro)* | — | — | `ERRO\|COMANDO_DESCONHECIDO\|<cmd>` |
+| `SAIR` | Encerra a conexão | `BYE` | nenhuma |
+| *(qualquer outro)* | nenhuma | nenhuma | `ERRO\|COMANDO_DESCONHECIDO\|<cmd>` |
 
 ## 2. Consulta de estado (UDP)
 
